@@ -27,6 +27,18 @@ public class CirculoTest {
         double real = c.getRadio();
         assertEquals(esperado, real);
     }
+
+
+     
+    @Test
+    public void testSetRadio() {
+        Circulo c = new Circulo(3.0);
+        c.setRadio(7.5);
+        double esperado = 7.5;
+        double real = c.getRadio();
+        assertEquals(esperado, real);
+    }
+
 }
 
 
