@@ -9,11 +9,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
  */
 public class CirculoTest {
 
-    /**
-     * Test del constructor vacio.
-     * Crea un objeto usando el constructor sin parametros
-     * y comprueba que el radio se inicializa a 0.
-     */
+    
     @Test
     public void testConstructorVacio() {
         Circulo c = new Circulo();
@@ -21,4 +17,16 @@ public class CirculoTest {
         double real = c.getRadio();
         assertEquals(esperado, real);
     }
+
+
+    
+    @Test
+    public void testGetRadio() {
+        Circulo c = new Circulo(5.0);
+        double esperado = 5.0;
+        double real = c.getRadio();
+        assertEquals(esperado, real);
+    }
 }
+
+
