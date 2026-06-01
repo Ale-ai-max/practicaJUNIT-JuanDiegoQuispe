@@ -39,6 +39,15 @@ public class CirculoTest {
         assertEquals(esperado, real);
     }
 
+
+    @Test
+    public void testCalcularArea() {
+        Circulo c = new Circulo(1.0);
+        double esperado = Math.PI;
+        double real = c.calcularArea();
+        assertEquals(esperado, real, 0.0);
+    }
+
 }
 
 
